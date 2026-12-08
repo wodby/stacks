@@ -189,6 +189,7 @@ features.
 | Stack | Repository |
 | --- | --- |
 | Envoy Gateway | [wodby/stack-envoy-gateway](https://github.com/wodby/stack-envoy-gateway) |
+| External Secrets Operator | [wodby/stack-external-secrets](https://github.com/wodby/stack-external-secrets) |
 | Monitoring | [wodby/stack-monitoring](https://github.com/wodby/stack-monitoring) |
 | Metrics | [wodby/stack-metrics](https://github.com/wodby/stack-metrics) |
 | AWS LB Controller | [wodby/stack-aws-lb-controller](https://github.com/wodby/stack-aws-lb-controller) |
