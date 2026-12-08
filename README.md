@@ -54,6 +54,8 @@ Before publishing a stack for others to use, review:
 | WordPress | [wodby/stack-wordpress](https://github.com/wodby/stack-wordpress) |
 | Ghost | [wodby/stack-ghost](https://github.com/wodby/stack-ghost) |
 | Laravel | [wodby/stack-laravel](https://github.com/wodby/stack-laravel) |
+| Laravel Go | [wodby/stack-laravel-go](https://github.com/wodby/stack-laravel-go) |
+| Laravel Rust | [wodby/stack-laravel-rust](https://github.com/wodby/stack-laravel-rust) |
 | Symfony | [wodby/stack-symfony](https://github.com/wodby/stack-symfony) |
 | Matomo | [wodby/stack-matomo](https://github.com/wodby/stack-matomo) |
 | Matomo (buildable) | [wodby/stack-matomo-buildable](https://github.com/wodby/stack-matomo-buildable) |
