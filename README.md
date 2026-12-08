@@ -158,6 +158,7 @@ Before publishing a stack for others to use, review:
 | Keycloak | [wodby/stack-keycloak](https://github.com/wodby/stack-keycloak) |
 | Keycloak (buildable) | [wodby/stack-keycloak-buildable](https://github.com/wodby/stack-keycloak-buildable) |
 | OpenBao | [wodby/stack-openbao](https://github.com/wodby/stack-openbao) |
+| Vault | [wodby/stack-vault](https://github.com/wodby/stack-vault) |
 
 ### AI inference stacks
 
